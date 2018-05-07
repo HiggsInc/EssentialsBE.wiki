@@ -237,3 +237,36 @@
 </tr>
 </tbody>
 </table>
+<h6>Home Commands</h6>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+<th>Usage</th>
+<th>Aliases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DelHome</td>
+<td>Removes a home</td>
+<td>/delhome <del>name</del>
+</td>
+<td>remhome, removehome</td>
+</tr>
+<tr>
+<td>Home</td>
+<td>Teleport to a home</td>
+<td>/home [name]</td>
+<td>homes</td>
+</tr>
+<tr>
+<td>SetHome</td>
+<td>Creates or updates a home position</td>
+<td>/sethome <del>name</del>
+</td>
+<td>createhome</td>
+</tr>
+</tbody>
+</table>
