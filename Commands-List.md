@@ -237,7 +237,7 @@
 </tr>
 </tbody>
 </table>
-<h6>Home Commands</h6>
+<h6>Home commands</h6>
 <table>
 <thead>
 <tr>
@@ -267,6 +267,117 @@
 <td>/sethome <del>name</del>
 </td>
 <td>createhome</td>
+</tr>
+</tbody>
+</table>
+<h6>PowerTool commands</h6>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+<th>Usage</th>
+<th>Aliases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PowerTool</td>
+<td>Toogle PowerTool on the item you're holding</td>
+<td>/powertool <del>command/c:chat macro</del> <del>arguments ...</del>
+</td>
+<td>pt</td>
+</tr>
+<tr>
+<td>PowerToolToogle</td>
+<td>Disable PowerTool from all the items</td>
+<td>/powertooltoogle</td>
+<td>ptt, pttoogle</td>
+</tr>
+</tbody>
+</table>
+<h6>Teleport commands</h6>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+<th>Usage</th>
+<th>Aliases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TPAll</td>
+<td>Teleports all the players to another player</td>
+<td>/tpall [player]</td>
+<td>**Not Available</td>
+</tr>
+<tr>
+<td>TPHere</td>
+<td>Teleport a player to you</td>
+<td>/tphere <del>player</del>
+</td>
+<td>s</td>
+</tr>
+<tr>
+<td>TPA</td>
+<td>Asks the player if you can teleport to them</td>
+<td>/tpa <del>player</del>
+</td>
+<td>call, tpask</td>
+</tr>
+<tr>
+<td>TPAHere</td>
+<td>Request a player to teleport to your position</td>
+<td>/tpahere <del>player</del>
+</td>
+<td><strong>not Available</strong></td>
+</tr>
+<tr>
+<td>TPAccept</td>
+<td>Accept a teleport request</td>
+<td>/tpaccept [player]</td>
+<td>tpyes</td>
+</tr>
+<tr>
+<td>TPDeny</td>
+<td>Decline a Teleport Request</td>
+<td>/tpdeny [player]</td>
+<td>tpno</td>
+</tr>
+</tbody>
+</table>
+<h6>Warp commands</h6>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+<th>Usage</th>
+<th>Aliases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DelWarp</td>
+<td>Delete a warp</td>
+<td>/delwarp <del>name</del>
+</td>
+<td>remwarp, removewarp, closewarp</td>
+</tr>
+<tr>
+<td>SetWarp</td>
+<td>Create a warp (or update it)</td>
+<td>/setwarp <del>name</del>
+</td>
+<td>openwarp, createwarp</td>
+</tr>
+<tr>
+<td>Warp</td>
+<td>Teleport to a warp</td>
+<td>/warp <del>name</del> [player]</td>
+<td>warps</td>
 </tr>
 </tbody>
 </table>
