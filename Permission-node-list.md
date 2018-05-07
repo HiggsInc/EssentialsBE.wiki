@@ -1,3 +1,5 @@
+<p>You can configure the following permission nodes with any <code>Permission Manager Plugin</code></p>
+
 <ul>
 <li>
 <code>essentials.ban</code>:
