@@ -26,7 +26,7 @@
 <td>Back</td>
 <td>Return to the last point before teleporting</td>
 <td>/back</td>
-<td>return</td>
+<td><strong>Not Available</strong></td>
 </tr>
 <tr>
 <td>Break</td>
@@ -67,10 +67,10 @@
 <td>height</td>
 </tr>
 <tr>
-<td>EssentialsPE</td>
-<td>See EssentialsPE's version</td>
-<td>/essentialspe [reload]</td>
-<td>esspe</td>
+<td>EssentialsBE</td>
+<td>See EssentialsBE's version</td>
+<td>/essentialsbe [reload]</td>
+<td>essbe</td>
 </tr>
 <tr>
 <td>Extinguish</td>
@@ -83,7 +83,7 @@
 <td>GetPos</td>
 <td>Get your/other current position</td>
 <td>/getpos [player]</td>
-<td>coords, position, pos, whereami, getlocation, getloc</td>
+<td><strong>Not Available</strong></td>
 </tr>
 <tr>
 <td>God</td>
